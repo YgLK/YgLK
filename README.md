@@ -1,4 +1,4 @@
-**Machine learning engineer from Kraków, focused on getting models to work reliably in production.**
+**Machine learning engineer focused on getting models to work reliably in production.**
 
 I'm currently working on LLM systems: agents, retrieval and evaluation.
 
